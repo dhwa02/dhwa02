@@ -1,5 +1,5 @@
  <div class="header">
-      <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=F5C0CA&text=DongHwa's%20GitHub%20&height=150&fontSize=60&descAlignY=75&descAlign=60" alt="DongHwa's GitHub">
+      <img src="https://DongHwa.vercel.app/api?type=transparent&fontColor=F5C0CA&text=DongHwa's%20GitHub%20&height=150&fontSize=60&descAlignY=75&descAlign=60" alt="DongHwa's GitHub">
     </div>
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me 🧑‍💻 </h2>
@@ -30,6 +30,7 @@
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📋 Stat 📋 </h2>
     
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=dhwa02&show_icons=true&theme=radical)    
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=dhwa02&show_icons=true&theme=radical)  
+![header](https://DongHwa.vercel.app/api?color=auto)
 
 <br>

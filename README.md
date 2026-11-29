@@ -1,5 +1,5 @@
  <div class="header">
-      <img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=capsule%20render&fontSize=90" />
+      <img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=DongHwa&fontSize=90" />
     </div>
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me 🧑‍💻 </h2>
